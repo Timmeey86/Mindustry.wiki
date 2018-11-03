@@ -1,3 +1,4 @@
+* [Home](https://github.com/Timmeey86/Mindustry/wiki/Home)
 * [Introduction and Goals](https://github.com/Timmeey86/Mindustry/wiki/Introduction-and-Goals)
 * [Constraints](https://github.com/Timmeey86/Mindustry/wiki/Development-Constraints) [Empty]
 * [Context and Scope](https://github.com/Timmeey86/Mindustry/wiki/Context-and-Scope) [Empty]
