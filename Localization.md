@@ -2,6 +2,8 @@
 
 One of Mindustry's [core features](Introduction-and-Goals) is **multi language support**. It is based on the ["Bundle" concept of libGDX](https://github.com/libgdx/libgdx/wiki/Internationalization-and-Localization). They already described perfectly how it works, so we won't repeat that here.
 
+The language setting will only be loaded at startup, which means a language change enforces a restart. There are currently no plans to support on-the-fly retranslation.
+
 ## Usage in Code
 ### Loading and retrieving information stored in bundles
 * Within Mindustry's `core` library, class `io.anuke.mindustry.io.BundleLoader` loads the localization bundle. In addition to the `libGDX` mechanism, it allows placing a custom, external bundle in a `bundle` subfolder. This feature allows translators and 
