@@ -47,7 +47,10 @@ For now, this section will just ask you friendly to use commands like `git help 
 1. Open IntelliJ IDEA. In the welcome screen, select `Import Project`.
 1. Navigate to your Mindustry `clone` and select the `build.gradle` file in the root directory, then press OK.
 1. Check `auto-import` and press OK again. Gradle will start loading stuff in background. This may take a while when done the first time.
-1. **If you are on `v58` or earlier, and don't want to develop for Android (this involves installing further things), go to `settings.gradle` and remove `'android', ` from the first line. Otherwise, you won't be able to run the program. This is different in later releases**
-1. Find the file desktop\build.gradle, right click it and select `Create 'build'...`
-1. In the dialog which opens, change the name to something meaningful like "Desktop" or "Debug Desktop", enter `run` as program arguments and lick OK
+1. **If you are on `v58` or earlier, and don't want to develop for Android (this involves installing further things), go to `settings.gradle` and remove `'android', ` from the first line. Otherwise, you won't be able to run the program. This is different in later releases.**
+1. In IntelliJ IDEA, select `Run->Edit Configurations`.
+1. Select the `+` icon and select `Gradle`.
+1. Set the `Name` field to something like "Run/Debug Mindustry".
+1. In the `Gradle project` field, type "Min", then select "Mindustry:desktop".
+1. Set `Tasks`to `run`, then click OK.
 1. In the top-right corner, click the green arrow or the bug symbol (there are also shortcuts) in order to run or debug Mindustry.
