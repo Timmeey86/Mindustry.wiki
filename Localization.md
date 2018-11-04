@@ -8,4 +8,6 @@ One of Mindustry's [core features](Introduction-and-Goals) is **multi language s
 * Localized texts can be retrieved through the static helper class `io.anuke.ucore.util.Bundles`, which serves as a wrapper in order to handle things like missing translations, missing keys, checking for keys and so on. Note that this class is part of [uCore](https://github.com/Anuken/uCore), not Mindustry directly.
 ### Example
 This is how item descriptions are retrieved in code:
-    this.description = Bundles.getOrNull("item." + this.name + ".description");
+```java
+this.description = Bundles.getOrNull("item." + this.name + ".description");
+```
