@@ -1,4 +1,4 @@
-If this was the 90s and Mindustry was shipped in a CD Box, it would probably look like this:
+If this was the 90s and Mindustry was a product being sold in a box, it would probably look like this (in case an amateur designer was employed):
 
 ![(Mindustry Virtual Product Box)](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/VirtualProductBox.png)
 
