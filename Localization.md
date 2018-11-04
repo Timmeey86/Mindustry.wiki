@@ -14,6 +14,8 @@ This is how item descriptions are retrieved in code:
 import io.anuke.ucore.util.Bundles;
 this.description = Bundles.getOrNull("item." + this.name + ".description");
 ```
+### Changing the translation
+TODO: Describe which class loads the configured language at which time during startup.
 
 ## Location of translation files
 
