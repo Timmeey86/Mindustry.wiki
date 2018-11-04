@@ -19,3 +19,9 @@ Ordered from vital to important:
 * **Modularity**: Mindustry should consist of several [loosely coupled](https://en.wikipedia.org/wiki/Coupling_(computer_programming)), but [strongly cohesive](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) modules. Remember how Mindustry is supposed to provide experience for multi-platform support? This is most clearly visible if there is a core package, and a package for every platform.
 * **Functional Correctness**: The satisfaction of the people playing Mindustry is inversely proportional to the number of bugs they encounter during gameplay. We'd rather have people wait another day or two for a new feature than supply a quick but unstable solution.
 * **Installability**: A software which is difficult to install can be very frustrating. Installing Mindustry should be intuitive and be similar to what is standard for each platform (for example a single click on 'Install' in Google Play Store must be sufficient).
+
+## Code Quality Constraints
+* In the context of entities, try to keep use of concrete classes to a minimum, instead using 'trait' interfaces like TargetTrait (can be targeted), SolidTrait (has a hitbox), TeamTrait (has a team), etc: avoid using "Unit" unless necessary
+* Keeping formatting the same across all files (e.g. no extra spaces). We will try to provide an IntelliJ formatting template here soon.
+* Try using American English only. If you learned only British English, this is hard, but having mixed class names in BE and AE is a lot worse.
+* Avoid getters and setters unless they're part of a trait or are very implementation specific. If something is final, there's definitely no need for a getter. IntelliJ can auto-generate getters/setters if it becomes necessary. Public (and if possible, final) fields should be used for data classes.
