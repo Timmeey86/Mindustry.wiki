@@ -10,5 +10,6 @@ One of Mindustry's [core features](Introduction-and-Goals) is **multi language s
 ### Example
 This is how item descriptions are retrieved in code:
 ```java
+import io.anuke.ucore.util.Bundles;
 this.description = Bundles.getOrNull("item." + this.name + ".description");
 ```
