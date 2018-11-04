@@ -1,4 +1,4 @@
-* [Home](../Home)
+* [Home](Home)
 * [Introduction and Goals](../Introduction-and-Goals)
 * [Constraints](../Development-Constraints) [Empty]
 * [Context and Scope](../Context-and-Scope) [Empty]
