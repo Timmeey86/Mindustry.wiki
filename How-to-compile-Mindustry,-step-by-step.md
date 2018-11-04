@@ -1,4 +1,4 @@
-This article is intended for developers who want to compile mindustry on their own, but don't know much about Git, Gradle or IntelliJ IDEA. If you know about these things, the information in [the readme](../blob/master/README.md#building) is probably sufficient.
+This article is intended for developers who want to compile mindustry on their own, but don't know much about Git, Gradle or IntelliJ IDEA. If you know about these things, the information in [the readme](../blob/master/README.md#building) is probably sufficient for you.
 
 ## Prerequesites
 
@@ -24,10 +24,30 @@ In order to properly work with the repository in future, there are a couple of t
 
 1. Open the Git shell / command line / terminal at your repository clone (i.e. the "Mindustry" folder) and type<br />
 `git remote -v`.<br />
-You will usually get output like this:
-> origin  https\://github.com/YourGitHubName/Mindustry.git (fetch)<br />
-> origin  https\://github.com/YourGitHubName/Mindustry.git (push)
-1. This basically means, in your git commands, you can refer to your Fork of Mindustry as "origin". However, sometimes we want to pull updates from the original repository into our own (this won't be automatic). This means we need to add another remote to the original repository. Usually, people call this `upstream`. We do this with the command<br />
-`git remote add upstream https://github.com/Anuke/Mindustry.git`
-1. Type `git remote -v` again and check the output. You will see that git now knows about both `origin` and `upstream`
+You will usually get output like this:<br />
+`origin  https://github.com/YourGitHubName/Mindustry.git (fetch)`<br />
+`origin  https://github.com/YourGitHubName/Mindustry.git (push)`
+1. This basically means, in your git commands, you can refer to your Fork of Mindustry as "origin", and this is possible for fetching from and pushing to the online repository. However, sometimes we want to pull updates from the original repository into our own (this won't be automatic). This means we need to add another remote to the original repository. Usually, people call this `upstream`. We do this with the command<br />
+`git remote add upstream https://github.com/Anuken/Mindustry.git`
+1. Type `git remote -v` again and check the output. You will see that git now knows about both `origin` and `upstream`.
+1. To test it, we can try pulling from the original repository:<br />`git pull upstream master`<br />This means we will pull the `master` branch of the `upstream` repository into the currently checked out branch (which is `master` since we did not change it). Dependent on if someone changed the original branch between the creation of your fork and right now, you will either get an `Already up to date.` message or some command line spam.
+1. Our local `clone` of the `origin` repository now contains the most recent changes of the `upstream` repository, but `origin` (your fork on Github) does not contain these changes (if any). In order to get them there, you need to do<br />`git push origin master`<br />This basically means you push your current branch into the `master` branch of the `origin`repository. If there were no changes, you'll get an `Everything up-to-date` message, but at least now you know how stuff works.
+1. Note that usually, you won't work in the master branch, but in a branch you created for your own changes, but now you know how the get the code Anuke currently has in their master branch.
 
+## Getting the code of a certain tag
+
+As long as you are on the `master` branch, you might have an unstable version. If you rather want to compile a stable one, you usually want to check out a `tag` instead. The most recent one can be found out from https://github.com/Anuken/Mindustry/tags. For example, if you want to check out the `v58` tag, do `git checkout tags/v58`, and git will switch your local `clone` to that tag. You will end up in a `detached HEAD` state, but you can ignore this. Just know that you won't be able to do any changes to the tag (That's what a tag is for - a fixed version of the code).
+
+## Creating a branch for changes
+
+For now, this section will just ask you friendly to use commands like `git help branch` and Google for finding out how to do stuff with git.
+
+## Compiling the code
+
+1. Open IntelliJ IDEA. In the welcome screen, select `Import Project`.
+1. Navigate to your Mindustry `clone` and select the `build.gradle` file in the root directory, then press OK.
+1. Check `auto-import` and press OK again. Gradle will start loading stuff in background. This may take a while when done the first time.
+1. **If you are on `v58` or earlier, and don't want to develop for Android (this involves installing further things), go to `settings.gradle` and remove `'android', ` from the first line. Otherwise, you won't be able to run the program. This is different in later releases**
+1. Find the file desktop\build.gradle, right click it and select `Create 'build'...`
+1. In the dialog which opens, change the name to something meaningful like "Desktop" or "Debug Desktop", enter `run` as program arguments and lick OK
+1. In the top-right corner, click the green arrow or the bug symbol (there are also shortcuts) in order to run or debug Mindustry.
