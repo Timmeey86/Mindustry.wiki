@@ -4,4 +4,4 @@
 
 ## Multi Language Support
 
-* The way multiple languages are supported by Mindustry is described in the [Localization](Localization) concept.
+* The [Localization](Localization) concept describes how Mindustry manages multiple languages.
