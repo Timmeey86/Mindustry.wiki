@@ -4,4 +4,4 @@
 
 ## Multi Language Support
 
-* Localization shall be performed with the help of `libGDX` and `uCore`. The [Localization](Localization guide page) describes this in detail.
+* Localization shall be performed with the help of `libGDX` and `uCore`. The [Localization guide page](Localization) describes this in detail.
