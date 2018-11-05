@@ -2,7 +2,7 @@
 * [Introduction and Goals](Introduction-and-Goals)
 * [Constraints](Development-Constraints) [Empty]
 * [Context and Scope](Context-and-Scope) [Empty]
-* [Fundamental Decisions](Fundamental-Decisions) [Empty]
+* [Fundamental Decisions](Fundamental-Decisions)
 * [Software Composition](Software-Composition) [Empty]
 * [System Behavior](System-Behavior) [Empty]
 * [Infrastructure & Deployment](Infrastructure-&-Deployment) [Empty]
