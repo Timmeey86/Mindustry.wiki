@@ -6,8 +6,8 @@ The language setting will only be loaded at startup, which means a language chan
 
 ## Usage in Code
 ### Loading and retrieving information stored in bundles
-* Within Mindustry's `core` library, class `io.anuke.mindustry.io.BundleLoader` loads the localization bundle. In addition to the `libGDX` mechanism, it allows placing a custom, external bundle in a `bundle` subfolder. This feature allows translators and 
-* Localized texts can be retrieved through the static helper class `io.anuke.ucore.util.Bundles`, which serves as a wrapper in order to handle things like missing translations, missing keys, checking for keys and so on. Note that this class is part of [uCore](https://github.com/Anuken/uCore), not Mindustry directly.
+* Within Mindustry's `core` library, class `io.anuke.mindustry.io.BundleLoader` loads the localization bundle. In addition to the `libGDX` mechanism, it allows placing a custom, external bundle in a `bundle` subfolder. This feature allows translators to test their translation file without having to compile Mindustry on their own.
+* Localized texts can be retrieved through the static helper class `io.anuke.ucore.util.Bundles`, which serves as a static wrapper  in order to handle things like missing translations, missing keys, checking for keys and so on. Note that this class is part of [uCore](https://github.com/Anuken/uCore), not Mindustry directly.
 ### Example
 This is how item descriptions are retrieved in code:
 ```java
