@@ -1,5 +1,6 @@
 # Mindustry Core Package
 ## Core Modules
+These modules are created through the ```init()``` method of the ```io.anuke.mindustry.Mindustry``` class at startup on every platform. The created instances are stored in the context of the static ```Vars``` class for easy access to them from everywhere. Since `Reusability` is not one of Mindustry's core [quality goals](Introduction-and-Goals#which-quality-attributes-are-most-important), the benefits of this approach outweigh the drawbacks.
 ### Overview
 ![(Mindustry Module Overview)](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/MindustryModules.png)
 ### Module description
