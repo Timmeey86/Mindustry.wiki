@@ -3,7 +3,7 @@
 * [Constraints](Development-Constraints) [Empty]
 * [Context and Scope](Context-and-Scope) [Empty]
 * [Fundamental Decisions](Fundamental-Decisions)
-* [Software Composition](Software-Composition) [Empty]
+* [Software Composition](Software-Composition)
 * [System Behavior](System-Behavior) [Empty]
 * [Infrastructure & Deployment](Infrastructure-&-Deployment) [Empty]
 * [Concepts](Concepts) [Empty]
