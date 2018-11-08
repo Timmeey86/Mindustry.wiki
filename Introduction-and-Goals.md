@@ -10,7 +10,7 @@ The essential features listed in this picture should always be in the back of yo
 
 [Anuke](https://github.com/Anuken) created Mindustry as a *hobby project* in order to create a **fun game** which is accessible to **many people** on **many platforms**. In addition to that, the development of mindustry shall provide experience on how designing and distributing a game can be achieved for several platforms at the same time.
 
-## What quality attributes are most important?
+## Which quality attributes are most important?
 
 Ordered from vital to important:
 
