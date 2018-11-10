@@ -1,10 +1,13 @@
 # Mindustry Core Package
 ## Core Modules
-These modules are created through the ```init()``` method of the ```io.anuke.mindustry.Mindustry``` class at startup on every platform. The created instances are stored in the context of the static ```Vars``` class for easy access to them from everywhere. Since `Reusability` is not one of Mindustry's core [quality goals](Introduction-and-Goals#which-quality-attributes-are-most-important), the benefits of this approach outweigh the drawbacks.
+These modules are created through the ```init()``` method of the ```io.anuke.mindustry.Mindustry``` class at startup on every platform.
+In case of a headless server, only the `Logic`, `World`, `Control` and `NetServer` modules are used.
+
+The created instances are stored in the context of the static ```Vars``` class for easy access to them from everywhere. Since `Reusability` is not one of Mindustry's core [quality goals](Introduction-and-Goals#which-quality-attributes-are-most-important), the benefits of this approach outweigh the drawbacks.
 ### Overview
 ![(Mindustry Module Overview)](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/MindustryModules.png)
 ### Module description
-_If you are able to provide a better description for any of these modules, feel free to edit them directly o send suggestions in the Discord #development channel._
+_If you are able to provide a better description for any of these modules, feel free to edit them directly or send suggestions in the Discord #development channel._
 
 Module|Responsibility
 ------|--------------
