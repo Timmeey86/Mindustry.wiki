@@ -65,3 +65,4 @@ While there currently are not many unit tests for Mindustry, we encourage you to
 1. In the `Gradle project` field, type "Min", then select "Mindustry:tests".
 1. Set `Tasks`to `test`, then click OK.
 1. In the top-right corner, select "Test Mindustry" in the dropdown if it isn't selected, then press the Run or Debug button.
+1. If you want to execute a single test, or a test class, IntelliJ displays clickable green arrows in the test class directly for doing this.
