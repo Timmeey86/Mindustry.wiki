@@ -41,7 +41,8 @@ As long as you are on the `master` branch, you might have an unstable version. I
 
 ## Creating a branch for changes
 
-For now, this section will just ask you friendly to use commands like `git help branch` and Google for finding out how to do stuff with git.
+There are a lot of awesome git tutorials in the internet, just google a bit and use `git help` commands.
+[Here is an example for the lazy ones](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
 
 ## Compiling the code
 
