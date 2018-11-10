@@ -1,4 +1,5 @@
 This article is intended for developers who want to compile mindustry on their own, but don't know much about Git, Gradle or IntelliJ IDEA. If you know about these things, the information in [the readme](../blob/master/README.md#building) is probably sufficient for you.
+This guide is written for Windows. If you are using any Unix distribution, you probably know how to adapt this to your world.
 
 ## Prerequesites
 
@@ -9,7 +10,7 @@ You need to have the following things installed (they are pretty standard for op
 
 Additionally, a GitHub account is highly recommended. This guide will assume you have one.
 
-## Getting a local copy of the source code (Windows Guide)
+## Getting a local copy of the source code
 
 1. After logging in to GitHub, go to https://github.com/Anuken/Mindustry and click the "Fork" button in the top-right corner.
 1. Click on "Clone or download" and copy the link
@@ -54,3 +55,12 @@ For now, this section will just ask you friendly to use commands like `git help 
 1. In the `Gradle project` field, type "Min", then select "Mindustry:desktop".
 1. Set `Tasks`to `run`, then click OK.
 1. In the top-right corner, click the green arrow or the bug symbol (there are also shortcuts) in order to run or debug Mindustry.
+
+## Running Unit Tests
+While there currently are not many unit tests for Mindustry, we encourage you to add some if you have any experience in the field. For example, you could do [Test Driven Bugfixing](https://evolveum.com/blog/test-driven-bugfixing/).
+1. Once you successfully compiled Mindustry, create another Run configuration using `Run->Edit Configurations`.
+1. Select the `+` icon and select `Gradle`.
+1. Set the `Name` field to something like "Test Mindustry".
+1. In the `Gradle project` field, type "Min", then select "Mindustry:tests".
+1. Set `Tasks`to `test`, then click OK.
+1. In the top-right corner, select "Test Mindustry" in the dropdown if it isn't selected, then press the Run or Debug button.
