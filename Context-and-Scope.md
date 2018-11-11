@@ -7,4 +7,4 @@ Contributors | This is any person that contributes to the development of Mindust
 Translators | This is any person who offered their help to translate mindustry. Note that many of the translators don't know much about programming so try keeping the translation process as simple as possible for them.
 Players | These are the users of Mindustry and the people who motivate us to continue development.
 mindustry.us.to | If the user enables the option to send crash reports automatically, they will be sent to this server in the unpleasant event of a `java.lang.NullPointerException` or similar.
-GitHub | In addition for hosting the code repository and this wiki, the GitHub (or more precisely GitHub API) is used for retrieving the change log from within the game.
+GitHub | In addition to hosting the code repository and this wiki, the GitHub (or more precisely GitHub API) is used for retrieving the change log from within the game.
