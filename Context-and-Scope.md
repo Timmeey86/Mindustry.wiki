@@ -1,4 +1,4 @@
-https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/SystemContext.png
+![System Context Diagram](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/SystemContext.png)
 
 Actor / External system | Description of relationship
 ------------------------|----------------------------
