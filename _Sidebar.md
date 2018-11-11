@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Introduction and Goals](Introduction-and-Goals)
 * [Constraints](Development-Constraints)
-* [Context and Scope](Context-and-Scope) [Empty]
+* [Context and Scope](Context-and-Scope)
 * [Fundamental Decisions](Fundamental-Decisions)
 * [Software Composition](Software-Composition)
 * [System Behavior](System-Behavior) [Empty]
