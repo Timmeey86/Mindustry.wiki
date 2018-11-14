@@ -1,10 +1,20 @@
-# Table of Contents
-* [Mindustry Component Overview](#mindustry-component-overview)
-* [Mindustry Core Package](#mindustry-core-package)
-
 # Mindustry Component Overview
+## Overview
 The source code of Mindustry is distributed into the following components (= the Gradle projects) in order to support the [Modularity quality goal](Introduction-and-Goals#which-quality-attributes-are-most-important):
+
 ![(Mindustry Component Overview)](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Components.png)
+## Component Description
+Component | Description
+----------|------------
+Annotations | Contains Java Annotation Processors which simplify things like calling remote methods on the server.
+[Core](#mindustry-core-package) | Contains most code of Mindustry. Classes which are specific to a certain platform do not belong here. Core classes do however know if they are being executed in a desktop, mobile or tablet environment.
+Tools | Contains various scripts which can be executed as a Gradle task. This is not used at runtime.
+Tests | Contains (so far a small number of) unit tests for Mindustry.
+Kryonet | Contains classes for basic TCP/UDP communication between Clients and Servers.
+Server | Contains code specific to headless servers which only provide a command line interface instead of a GUI.
+Desktop | Contains code specific to Windows or Unix desktop environments.
+Android | Contains code specific to Android phones or tablets.
+iOS | Contains code specific to Apple iPhones or iPads.
 
 # Mindustry Core Package
 ## Core Modules
