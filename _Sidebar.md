@@ -4,6 +4,7 @@
 * [Context and Scope](Context-and-Scope)
 * [Fundamental Decisions](Fundamental-Decisions)
 * [Software Composition](Software-Composition)
+  * [Loadable Content](Loadable-Content)
 * [System Behavior](System-Behavior) [Empty]
 * [Infrastructure & Deployment](Infrastructure-&-Deployment) [Empty]
 * [Concepts](Concepts) [Empty]
