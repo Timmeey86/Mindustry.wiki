@@ -6,7 +6,7 @@
 * [Software Composition](Software-Composition)
 * [System Behavior](System-Behavior) [Empty]
 * [Infrastructure & Deployment](Infrastructure-&-Deployment) [Empty]
-* [Concepts](Concepts) [Empty]
+* [Concepts](Concepts)
 * [Architecture Decisions](Architecture-Decisions) [Empty]
 * [Known Code Risks and Technical Debts](Known-code-risks-and-technical-debts) [Empty]
 * [Glossary](Glossary) [Empty]
