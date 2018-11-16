@@ -1,6 +1,6 @@
 ## Essential Features
 
-If this was the 90s and Mindustry was a product being sold in a box, it would probably look like this:
+If this was the 90s and Mindustry was a product being sold in a box, it would maybe look similar to this:
 
 ![(Mindustry Virtual Product Box)](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/VirtualProductBox.png)
 
