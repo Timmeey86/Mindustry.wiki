@@ -1,0 +1,1 @@
+![Composition of 'Content' class and subclasses](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/ContentSubtypes.png)
