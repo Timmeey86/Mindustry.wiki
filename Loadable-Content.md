@@ -1,5 +1,4 @@
 ## Table of Contents
-
 * [Loadable Content Overview](#Loadable-Content-Overview)
 * [Block Overview](#Block-Overview)
 * [Defensive Blocks](#Defensive-Blocks)
@@ -32,25 +31,25 @@ It is important to understand that the classes here do not directly correspond t
 [Up](#Table-of-Contents)
 
 ## Defensive Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Defense.png)
 [Up](#Table-of-Contents)
 
 ## Unit Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Units.png)
 [Up](#Table-of-Contents)
 
 ## Production Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Production.png)
 [Up](#Table-of-Contents)
 
 ## Distribution Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Distribution.png)
 [Up](#Table-of-Contents)
 
 ## Storage Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Storage.png)
 [Up](#Table-of-Contents)
 
 ## Power Blocks
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Power.png)
 [Up](#Table-of-Contents)
