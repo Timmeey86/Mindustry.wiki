@@ -28,7 +28,7 @@ It is important to understand that the classes here do not directly correspond t
 [Up](#Table-of-Contents)
 
 ## Block Overview
-
+![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Subtypes.png)
 [Up](#Table-of-Contents)
 
 ## Defensive Blocks
