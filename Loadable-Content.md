@@ -28,7 +28,7 @@ It is important to understand that the classes here do not directly correspond t
 [Up](#Table-of-Contents)
 
 ## Block Overview
-This diagram lists only the highest tier of `Block` subtypes. Further descendants follow in the diagrams below.
+This diagram lists only the `Block` subtypes which are directly in the `io.anuke.mindustry.world.blocks` namespace. Further descendants follow in the diagrams below.
 ![](https://raw.githubusercontent.com/wiki/Timmeey86/Mindustry/img/design/Blocks_Subtypes.png)
 [Up](#Table-of-Contents)
 
