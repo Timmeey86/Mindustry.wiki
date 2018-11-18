@@ -1,5 +1,6 @@
 These test cases can be used for the decision about what kind of unit tests should be written / what could be tested manually.
-Simple Ingame Test Cases:
+
+### Simple Ingame Test Cases:
 
 Input | Expected Output
 ------|----------------
