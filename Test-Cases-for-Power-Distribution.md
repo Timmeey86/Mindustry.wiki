@@ -7,3 +7,5 @@ Input | Expected Output
 21 Solar Panels (21*0.27 = 5.67 output) + Water Extractor (5.4 usage) | Energy Levels slowly rise
 20 Solar Panels (20*0.27 = 5.4 output) + Water Extractor (5.4 usage), then place non-firing Arc Turret (30 capacity) | Extractor gets drained, Arc fills up. When Arc is full, everything is stable but extractor never gets filled.
 20 Solar Panels (20*0.27 = 5.4 output) + Water Extractor (5.4 usage), then place non-firing Arc Turret (30 capacity) | Extractor gets drained, Arc fills up. When Arc is full, Extractor and Solar Panels slowly fill
+
+Cases #3 and #4 do not work in v59 but work in current pre-v60 master
