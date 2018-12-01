@@ -1,6 +1,7 @@
 ## Currently planned changes for the new power distribution system:
 * Generators distribute power instantly
 * Many blocks don't have buffers but consume power instantly
+* Direct (instant) consumers which have a production speed adjust their production speed linearly to the supplied power percentage, but will not produce below a configurable threshold (60% by default).
 * Generators start at 0 efficiency (except for solar) and get updated once valid inputs are received
 * Buffered consumers draw power at a fixed rate per second until full, then stop drawing power.
 
