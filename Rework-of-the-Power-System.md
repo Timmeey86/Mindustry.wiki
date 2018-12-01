@@ -8,4 +8,4 @@
 * Any efficiency of 0.5 reflects 100% (also flammability, radiactivity, etc)
 * powerProduction is specified for an efficiency of 1.0. This means, a 100% efficient power producer will only produce half of what is specified per tick. 
 * The game will display a base power production based on 100% efficiency
-* The power rework does not intent to change the balance of the power system
+* The power rework does not intend to change the balance of the power system
